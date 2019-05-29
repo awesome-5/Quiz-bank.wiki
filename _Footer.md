@@ -50,3 +50,4 @@ REQ 18 _Security_: The system should check that the password matched a username.
 REQ 19. _Maintainability_: The System should be be easy to maintain 
 
 
+![Use cases diagram](https://drive.google.com/file/d/1F-3lGEeredX3wjJHLFWEcrJb-vNIMw2i/view?usp=sharing)
