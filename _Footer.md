@@ -4,7 +4,8 @@ The Wiki provides an architectural overview of the Wits Quiz Bank, a software th
  
 This view details the requirements and use-cases of the quiz bank. 
 
-Functional requirements:
+
+**Functional requirements:**
 
 REQ 1. The system should allow user access (login with username and password) while preventing access to unregistered user
 
@@ -24,26 +25,28 @@ REQ 8. The system should keep track of the last time a question was used in a te
 
 REQ 9. All functionality must be available from local PCs.
 
-Non-functional requirements:
 
-REQ 10. FUNCTIONALITY: The system should be able to perform all the necessary functions required by the Quiz Bank, without relying on another system to perform these functions
 
-REQ 11. USABILITY: The system should be user-friendly: clear layout, function easy to find, logical flow between pages and functionalities. 
+**Non-functional requirements:**
 
-REQ 12. RELIABILITY: The system needs to show accurate, correct and updated data all the time
+REQ 10. _Functionality_: The system should be able to perform all the necessary functions required by the Quiz Bank, without relying on another system to perform these functions
 
-REQ  13. PERFORMANCE: The system should handle/process requests and retrieve data relatively fast (a few seconds) 
+REQ 11. _Usability_: The system should be user-friendly: clear layout, function easy to find, logical flow between pages and functionalities. 
 
-REQ 14. SCALABILITY: The system should be scalable to allow multiple users to be able to register in the system. The system should also be able to handle large volumes of data without providing a significant time delay. 
+REQ 12. _Reliability_: The system needs to show accurate, correct and updated data all the time
 
-REQ 15. DEPLOYMENT: The system should be easy to deploy on the local device and establishes relevant connection with the servers 
+REQ 13. _Performance_: The system should handle/process requests and retrieve data relatively fast (a few seconds) 
 
-REQ 16. TESTABILITY: The system should be easily testable and achieve good coverage to ensure it is running appropriately without any major bugs.
+REQ 14. _Scalability_: The system should be scalable to allow multiple users to be able to register in the system. The system should also be able to handle large volumes of data without providing a significant time delay. 
 
-REQ 17. DEVELOPMENT: The system should be developed so as to allow an easy updating or improving of the system and adding of new features. 
+REQ 15. _Deployment_: The system should be easy to deploy on the local device and establishes relevant connection with the servers 
 
-REQ 18 SECURITY: The system should check that the password matched a username.
+REQ 16. _Testability_: The system should be easily testable and achieve good coverage to ensure it is running appropriately without any major bugs.
 
-REQ 19. MAINTAINABILITY: The System should be be easy to maintain 
+REQ 17. _Development_: The system should be developed so as to allow an easy updating or improving of the system and adding of new features. 
+
+REQ 18 _Security_: The system should check that the password matched a username.
+
+REQ 19. _Maintainability_: The System should be be easy to maintain 
 
 
