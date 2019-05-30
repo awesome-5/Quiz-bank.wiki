@@ -58,12 +58,12 @@ REQ 19. _Maintainability_: The System should be be easy to maintain
 
 ![Traceability matrix](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/tracability%20matrix%20quiz%20bank.png)
 
-**Logical View**
+###Logical View
 
 This view details the services provided by the system to end-users with a class diagram.
 
 
-**Process View**
+###Process View
 
 This view highlights the dynamic aspects of the system, such as the processes and the communications between them, with some activity diagrams
 
@@ -73,13 +73,13 @@ This view highlights the dynamic aspects of the system, such as the processes an
 ![edit course](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/SD%20activity%20diagrams-modify%20question.png)
 ![create test](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/SD%20activity%20diagrams-create%20test.png)
 
-**Development View**
+###Development View
 
 This view, also called the implementation view, details the software from a programmer’s perspective with a component diagram
 
 ![Component diagram](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/Component%20Diagram.png)
 
-**Physical View**
+###Physical View
 
 This view provides an insight on the system from an engineer point of view; it draws the topology of the software components on the physical layers and of the physical connections between them with a deployment diagram
 
