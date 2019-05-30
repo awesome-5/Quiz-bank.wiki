@@ -54,6 +54,9 @@ REQ 19. _Maintainability_: The System should be be easy to maintain
 
 ![Use cases diagram](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/Use%20Case%20Diagram.png)
 
+**Matrix**
+
+![Traceability matrix](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/tracability%20matrix%20quiz%20bank.png)
 
 **Logical View**
 
@@ -64,13 +67,20 @@ This view details the services provided by the system to end-users with a class 
 
 This view highlights the dynamic aspects of the system, such as the processes and the communications between them, with some activity diagrams
 
+![create user](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/login-create-user-activity-diagram.png)
+![create course](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/activity-course-create.png)
+![create question](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/SD%20activity%20diagrams-create%20question.png)
+![edit course](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/SD%20activity%20diagrams-modify%20question.png)
+![https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/SD%20activity%20diagrams-create%20test.png](create test)
 
 **Development View**
+
 This view, also called the implementation view, details the software from a programmer’s perspective with a component diagram
 
 ![Component diagram](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/Component%20Diagram.png)
 
-Physical View
+**Physical View**
+
 This view provides an insight on the system from an engineer point of view; it draws the topology of the software components on the physical layers and of the physical connections between them with a deployment diagram
 
 ![Deployment diagram](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/Deployment%20Diagram.png)
