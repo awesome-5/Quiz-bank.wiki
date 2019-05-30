@@ -50,4 +50,28 @@ REQ 18 _Security_: The system should check that the password matched a username.
 REQ 19. _Maintainability_: The System should be be easy to maintain 
 
 
-![Use cases diagram](https://drive.google.com/file/d/1F-3lGEeredX3wjJHLFWEcrJb-vNIMw2i/view?usp=sharing)
+**Use cases**
+
+![Use cases diagram](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/Use%20Case%20Diagram.png)
+
+
+**Logical View**
+
+This view details the services provided by the system to end-users with a class diagram.
+
+
+**Process View**
+
+This view highlights the dynamic aspects of the system, such as the processes and the communications between them, with some activity diagrams
+
+
+**Development View**
+This view, also called the implementation view, details the software from a programmer’s perspective with a component diagram
+
+![Component diagram](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/Component%20Diagram.png)
+
+Physical View
+This view provides an insight on the system from an engineer point of view; it draws the topology of the software components on the physical layers and of the physical connections between them with a deployment diagram
+
+![Deployment diagram](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/Deployment%20Diagram.png)
+
