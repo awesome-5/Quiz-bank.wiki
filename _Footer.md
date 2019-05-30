@@ -71,7 +71,7 @@ This view highlights the dynamic aspects of the system, such as the processes an
 ![create course](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/activity-course-create.png)
 ![create question](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/SD%20activity%20diagrams-create%20question.png)
 ![edit course](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/SD%20activity%20diagrams-modify%20question.png)
-![https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/SD%20activity%20diagrams-create%20test.png](create test)
+![create test](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/SD%20activity%20diagrams-create%20test.png)
 
 **Development View**
 
