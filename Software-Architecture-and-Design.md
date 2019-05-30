@@ -1,9 +1,16 @@
 The Wiki provides an architectural overview of the Wits Quiz Bank, a software that is meant to accompany the lecturer in the making of the exams. Following the 4+1 Architectural View Model, this wiki details the logical, process, development and physical views, as well as the scenarios. 
+<table>
 
 ### Scenarios
  
 This view details the requirements and use-cases of the quiz bank. 
-
+![UC 1 2 3](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/Use%20cases/UC%201%202%203.png)
+![UC 4 5](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/Use%20cases/UC%204%205%20.png)
+![UC 6 7](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/Use%20cases/UC%207%206.png)
+![UC 8 9](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/Use%20cases/UC%208%209.png)
+![UC 10 11](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/Use%20cases/UC%2010%2011.png)
+![UC 12 13](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/Use%20cases/UC%2012%2013.png)
+![UC 14 15](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/Use%20cases/UC%2014%2015.png)
 
 **Functional requirements:**
 
