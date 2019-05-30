@@ -70,6 +70,7 @@ REQ 19. _Maintainability_: The System should be be easy to maintain
 
 This view details the services provided by the system to end-users with a class diagram.
 
+![class diagram](https://github.com/awesome-5/Quiz-bank/blob/master/Diagrams/Class%20diagram.png)
 
 ### Process View
 
